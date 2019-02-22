@@ -16,3 +16,5 @@
 !/log/.keep
 /tmp
 *~
+config.bat
+node_modules
